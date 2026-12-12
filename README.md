@@ -10,7 +10,7 @@ A retro arcade browser game where a grumpy old-school programmer smacks bad code
 
 ## 🎮 Play Now
 
-**[👉 Play GET OFF MY STACK!](https://paperhurts.github.io/get-off-my-stack/)**
+**[👉 Play GET OFF MY STACK!](https://toys.paperhurts.com/get-off-my-stack/)**
 
 ## About
 
@@ -96,6 +96,15 @@ This game was inspired by a real conversation about:
 - A developer named Dan who removed square brackets to fix a compiler error
 - 1000-line IF/ELSE statements found in the wild in SAP
 - The statistical significance of deploying 25 mimics in a D&D dungeon
+
+## Publishing
+
+Merging to `main` does not publish by itself. The toys site rebuilds daily and picks up `main` then; to
+publish now, run:
+
+```
+gh workflow run deploy.yml -R paperhurts/toys
+```
 
 ## License
 
