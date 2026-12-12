@@ -166,6 +166,25 @@ color: #0d1117;
 box-shadow: 0 0 20px rgba(0, 255, 65, 0.5);
 }
 
+.more-toys {
+position: absolute;
+right: 4px;
+bottom: 4px;
+padding: 4px;
+color: #7fdbff;
+font-family: 'VT323', monospace;
+font-size: 14px;
+}
+
+/* On the narrowest phones the button nearly reaches the corner. */
+@media (max-width: 340px) {
+.more-toys {
+right: 2px;
+padding: 4px 2px;
+font-size: 13px;
+}
+}
+
 .game-over-title {
 color: #ff4136;
 font-size: 24px;
@@ -313,6 +332,7 @@ box-shadow: 0 0 25px rgba(255, 65, 54, 0.6);
       <span style="color: #ff4136;">WARNING: Contains excessive JavaScript</span>
     </div>
     <button class="start-btn" onclick="startGame()">INSERT COIN</button>
+    <a class="more-toys" href="https://toys.paperhurts.com/" title="toys.paperhurts.com">more toys</a>
   </div>
 
   <div id="game-over-screen">
